@@ -1,0 +1,7 @@
+interface:
+  display_name: "Handoff From Side To Main"
+  short_description: "Turn side-task decisions into a main-task handoff"
+  default_prompt: "Use $handoff-from-side-to-main to prepare a concise, paste-ready handoff for the main task."
+
+policy:
+  allow_implicit_invocation: false
