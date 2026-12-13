@@ -1,0 +1,4 @@
+interface:
+  display_name: "Handoff to New Thread"
+  short_description: "Push current work and write a concise handoff prompt"
+  default_prompt: "Use $handoff-to-new-thread to push this task's work and give me a concise prompt for a fresh thread."

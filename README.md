@@ -29,3 +29,19 @@ Use $skill-installer to install the handoff-from-side-to-main skill from https:/
 
 The skill is deliberately explicit-invocation-only. It will not generate a
 handoff merely because a task happens to mention side conversations.
+
+## Handoff to New Thread
+
+[`handoff-to-new-thread`](skills/handoff-to-new-thread/SKILL.md) saves and
+pushes the current task's work, then produces a concise prompt for a fresh
+thread with the goal, recent progress, decisions, and next steps.
+
+Invoke `$handoff-to-new-thread` when you are ready to move ongoing work
+to a new thread. It follows the task's established Git workflow and verifies
+that the saved work reached the remote.
+
+### Install
+
+```text
+Use $skill-installer to install the handoff-to-new-thread skill from https://github.com/aditya-ramabadran/codex-skills/tree/main/skills/handoff-to-new-thread as a user-level skill.
+```
